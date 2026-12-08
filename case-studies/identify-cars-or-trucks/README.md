@@ -39,5 +39,5 @@ python -m ipykernel install --user --name=myenv --display-name "Python (myenv)"
 ```
 #### 3. Open a Jupyter Notebook in Anaconda Navigator
 ```bash
-jupyter notebook
+jupyter notebook mynote.ipynb
 ```
