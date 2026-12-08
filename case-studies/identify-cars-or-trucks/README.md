@@ -3,7 +3,7 @@
 #### Notes:
 - This project was developed and executed on a Windows operating system.
 - A conda environment must be created, and the required Python libraries installed via bash.
-- All code is run in a Jupyter Notebook
+- All code should be run on a Jupyter Notebook
 
 #### Dataset
 This project uses the [Car or Truck?](https://www.kaggle.com/datasets/ryanholbrook/car-or-truck) dataset from Kaggle.
