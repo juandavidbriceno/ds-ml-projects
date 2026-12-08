@@ -37,7 +37,7 @@ pip install matplotlib==3.7.1
 pip install ipykernel
 python -m ipykernel install --user --name=myenv --display-name "Python (myenv)"
 ```
-#### 3. Open a Jupyter Notebook in Anaconda Navigator
+#### 3. Open the Jupyter Notebook in Anaconda Navigator
 ```bash
 jupyter notebook car_or_truck_classification.ipynb
 ```
